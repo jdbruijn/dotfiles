@@ -34,6 +34,14 @@
   "release": {
     "extends": "@vidavidorra/semantic-release-config"
   },
+  "overrides": {
+    "@vidavidorra/commitlint-config": {
+      "@commitlint/config-conventional": "21.2.4"
+    },
+    "semantic-release": {
+      "@semantic-release/release-notes-generator": "15.0.0-beta.2"
+    }
+  },
   "devDependencies": {
     "@commitlint/cli": "21.2.4",
     "@vidavidorra/commitlint-config": "8.0.2",
