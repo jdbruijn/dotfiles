@@ -1,6 +1,6 @@
 cask_args appdir: '/Applications'
 
-tap 'dotenvx/brew'
+tap 'dotenvx/brew', trusted: true
 
 brew 'bat'
 brew 'cmake'
