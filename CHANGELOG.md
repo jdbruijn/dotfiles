@@ -1,3 +1,31 @@
+## [3.3.0](https://github.com/jdbruijn/dotfiles/compare/v3.2.0...v3.3.0) (2026-12-01)
+
+### Miscellaneous Chores
+
+- **deps:** lock-file maintenance, and override semantic-release ([860bc8a](https://github.com/jdbruijn/dotfiles/commit/860bc8ad7a5cfed3d6cd2d478e5622341f681145))
+- **deps:** update dependency @commitlint/cli to v21.2.4 ([#70](https://github.com/jdbruijn/dotfiles/issues/70)) ([62b836d](https://github.com/jdbruijn/dotfiles/commit/62b836d88dfc1c05c61385978eef7ea00f3c23c5))
+- **deps:** update dependency @vidavidorra/semantic-release-config to v2.0.4 ([#69](https://github.com/jdbruijn/dotfiles/issues/69)) ([c9c3686](https://github.com/jdbruijn/dotfiles/commit/c9c3686d4ce7de02e24bb58d5dde060a4880cc6a))
+- **deps:** update dependency lint-staged to v17.6.0 ([#74](https://github.com/jdbruijn/dotfiles/issues/74)) ([a4d721c](https://github.com/jdbruijn/dotfiles/commit/a4d721c133b6c5fd732abfbceb74ae1c00e0a942))
+- **deps:** update dependency lint-staged to v17.6.1 ([#81](https://github.com/jdbruijn/dotfiles/issues/81)) ([e0b2331](https://github.com/jdbruijn/dotfiles/commit/e0b2331b73b2801c62c94f77c8dce54e0d78a779))
+- **deps:** update dependency prettier to v3.10.1 ([#79](https://github.com/jdbruijn/dotfiles/issues/79)) ([3088ef7](https://github.com/jdbruijn/dotfiles/commit/3088ef749ca27396127d6507ca7d84e6b872d912))
+- **deps:** update dependency prettier to v3.9.10 ([#71](https://github.com/jdbruijn/dotfiles/issues/71)) ([7e2fe77](https://github.com/jdbruijn/dotfiles/commit/7e2fe77624078bf056f4561c8c0676caeda6b84c))
+- **deps:** update dependency semantic-release to v25.0.9 ([#72](https://github.com/jdbruijn/dotfiles/issues/72)) ([d84d099](https://github.com/jdbruijn/dotfiles/commit/d84d0992f3db4b2d2e4de60d5f426fd09d5e15a1))
+- **deps:** update dependency semantic-release to v26 ([#80](https://github.com/jdbruijn/dotfiles/issues/80)) ([f8d166b](https://github.com/jdbruijn/dotfiles/commit/f8d166b98ed8b08ffca926eef6c4033c65dd278d))
+- **deps:** update vidavidorra/.github action to v8.1.28 ([#76](https://github.com/jdbruijn/dotfiles/issues/76)) ([7818545](https://github.com/jdbruijn/dotfiles/commit/7818545013fcf3b965cefeca58db9d983af60d2a))
+- **deps:** update vidavidorra/.github action to v8.1.31 ([#77](https://github.com/jdbruijn/dotfiles/issues/77)) ([cd5a7bd](https://github.com/jdbruijn/dotfiles/commit/cd5a7bdfcac73d96cf2ab6ab38d0e95f8774c3c9))
+- **deps:** update vidavidorra/.github action to v9 ([#82](https://github.com/jdbruijn/dotfiles/issues/82)) ([57e59e4](https://github.com/jdbruijn/dotfiles/commit/57e59e45c9496f87534d267441de48e842906e4b))
+
+### Features
+
+- **mise:** add `scc`, https://github.com/boyter/scc, for counting lines of code ([7141eb8](https://github.com/jdbruijn/dotfiles/commit/7141eb810382e08838011f8628786129113e910a))
+- **neovim:** add `<leader>sG` keymap to seach by grep including hidden files ([fd94365](https://github.com/jdbruijn/dotfiles/commit/fd943658a2e21e427a5979b36bfd0c888daecddc))
+
+### Bug Fixes
+
+- **homebrew:** trust the `domt4/autoupdate` tap in the `install` script ([5e808a2](https://github.com/jdbruijn/dotfiles/commit/5e808a27b404955099b38389e37570fe46cc61f1))
+- **homebrew:** trust the `dotenvx/brew` tap ([2c1fada](https://github.com/jdbruijn/dotfiles/commit/2c1fadacc3186296d5864001d8fbcc831be0205b))
+- **zsh:** add `--no-graph-indent` to `glolnc` alias, preventing indentation of results ([4225799](https://github.com/jdbruijn/dotfiles/commit/42257993b1a1af3202681dc93beb1b524687e1f1))
+
 ## [3.2.0](https://github.com/jdbruijn/dotfiles/compare/v3.1.1...v3.2.0) (2026-10-30)
 
 ### Documentation
