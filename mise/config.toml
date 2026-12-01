@@ -13,3 +13,5 @@ node = 'lts'
 rust = { version = 'latest', profile = 'default', components = 'rust-analyzer' }
 
 tree-sitter = 'latest'
+
+'github:boyter/scc' = 'latest'
