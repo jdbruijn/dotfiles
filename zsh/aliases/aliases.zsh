@@ -8,7 +8,7 @@ alias nr='npm run --silent'
 alias path='echo -e ${PATH//:/\\n}'
 
 # Git.
-alias glolnc='glol --grep="^chore" --invert-grep'
+alias glolnc='glol --grep="^chore" --invert-grep --no-graph-indent'
 
 function gclb() {
   local repository="${1}"
