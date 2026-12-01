@@ -29,6 +29,7 @@ configure_autoupdate() {
     echo ' INFO: configuring Homebrew autoupdate'
     . "${DOTFILES}/homebrew/path"
     brew tap domt4/autoupdate
+    brew trust domt4/autoupdate
 
     mkdir -p "${HOME}/Library/LaunchAgents"
     brew autoupdate delete | sed -u 's/^/    [homebrew] /'
