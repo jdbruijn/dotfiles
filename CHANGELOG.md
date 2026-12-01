@@ -1,3 +1,14 @@
+## [3.3.1](https://github.com/jdbruijn/dotfiles/compare/v3.3.0...v3.3.1) (2026-12-01)
+
+### Miscellaneous Chores
+
+- **deps:** update dependency @semantic-release/release-notes-generator to v15.0.0-beta.4 ([#84](https://github.com/jdbruijn/dotfiles/issues/84)) ([7c03a7a](https://github.com/jdbruijn/dotfiles/commit/7c03a7adc662da20bce6dd6b96aa8e9a3849ae36))
+- **deps:** update dependency lint-staged to v17.6.3 ([#83](https://github.com/jdbruijn/dotfiles/issues/83)) ([25c18b9](https://github.com/jdbruijn/dotfiles/commit/25c18b910ffdc05fde1293648f6e22ffdfa0d7b2))
+
+### Documentation
+
+- remove miscellaneous chores from the changelog ([ab82e8d](https://github.com/jdbruijn/dotfiles/commit/ab82e8dc3162bf7e54693d27c373476202f0de6c))
+
 ## [3.3.0](https://github.com/jdbruijn/dotfiles/compare/v3.2.0...v3.3.0) (2026-12-01)
 
 ### Features
